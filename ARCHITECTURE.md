@@ -11,6 +11,7 @@ Overview of everything deployed on the Raspberry Pi 5 (`leopi`, LAN
 | `homepage` | Dashboard (gethomepage) | https://dashboard.leojan.fr | Landing page + system metrics |
 | `adguard-home` | AdGuard Home | https://adguard.leojan.fr | Network DNS + ad blocking (port 53) |
 | `vaultwarden` | Vaultwarden | https://vault.leojan.fr | Bitwarden-compatible password manager |
+| `stirling-pdf` | Stirling PDF | https://pdf.leojan.fr | PDF toolbox, built-in login, storage off |
 | `WebCV` | Web CV (Next.js front) | https://leojan.fr | Personal CV site |
 | `WebCV_backend` | Strapi CMS | https://admin.leojan.fr | CV content backend for WebCV |
 | `AdventCalendar` | Advent Calendar (Next.js) | https://calendar.leojan.fr | + Postgres |
