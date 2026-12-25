@@ -15,7 +15,7 @@ Overview of everything deployed on the Raspberry Pi 5 (`leopi`, LAN
 | `WebCV` | Web CV (Next.js front) | https://leojan.fr | Personal CV site |
 | `WebCV_backend` | Strapi CMS | https://admin.leojan.fr | CV content backend for WebCV |
 | `AdventCalendar` | Advent Calendar (Next.js) | https://calendar.leojan.fr | + Postgres |
-| `dot` | Frisbee Bot | _(no web UI)_ | Telegram bot, `/health` only; + Ollama |
+| `dot` | Frisbee Bot | https://dot.leojan.fr | Telegram bot + its admin panel; + Ollama |
 | `isponsorblocktv` | iSponsorBlockTV | _(no web UI)_ | Skips YouTube sponsors/ads on the Google TV via the Lounge API |
 | `raspberry-pi-config` | Host config (this repo) | — | DuckDNS, DNS split-horizon, NetworkManager |
 
